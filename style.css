@@ -1,0 +1,190 @@
+/* Global Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #0d1117;
+  color: #e6edf3;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #1f1c2c, #928DAB);
+  text-align: center;
+  padding: 80px 20px;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.resume-button {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #e6edf3;
+  color: #1f1c2c;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.resume-button:hover {
+  background: #c9d1d9;
+  transform: scale(1.05);
+}
+
+/* Section Titles */
+section h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+  color: #fff;
+  position: relative;
+}
+
+section h2::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #ff6ec4, #7873f5);
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* About Section */
+#about {
+  padding: 70px 20px;
+  max-width: 900px;
+  margin: 40px auto;
+  background: #161b22;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  text-align: center;
+}
+
+#about p {
+  font-size: 1.1rem;
+  color: #c9d1d9;
+}
+
+/* Skills Section */
+#skills {
+  padding: 70px 20px;
+  background: #0d1117;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.skill-card {
+  background: #161b22;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 500;
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: default;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 25px rgba(255,110,196,0.3);
+  background: linear-gradient(135deg, #ff6ec4, #7873f5);
+}
+
+/* Projects Section */
+#projects {
+  background: #161b22;
+  padding: 70px 20px;
+}
+
+.project-card {
+  background: #0d1117;
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 25px rgba(120,115,245,0.3);
+}
+
+.project-card h3 {
+  color: #ff6ec4;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  color: #c9d1d9;
+  margin-bottom: 15px;
+}
+
+.project-card a {
+  display: inline-block;
+  text-decoration: none;
+  color: #fff;
+  background: linear-gradient(135deg, #ff6ec4, #7873f5);
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.project-card a:hover {
+  background: linear-gradient(135deg, #ff4db2, #5a52e0);
+}
+
+/* Contact Section */
+/* Contact Section */
+#contact {
+  background: #0d1117;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+#contact p {
+  font-size: 1.1rem;
+  margin: 10px 0;
+  color: #8be9fd; /* brighter aqua blue text */
+}
+
+#contact a {
+  color: #ff6ec4; /* pink accent links */
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+  color: #ff9ed9; /* softer hover effect */
+}
+
+
+/* Footer */
+footer {
+  background: #161b22;
+  color: #8b949e;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
